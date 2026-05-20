@@ -1,0 +1,30 @@
+## Build output
+bin/
+obj/
+publish/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userprefs
+
+## Rider / JetBrains
+.idea/
+
+## SQLite database (user data)
+*.db
+*.db-shm
+*.db-wal
+
+## Logs
+*.log
+
+## OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+## Temp error/output files
+err.txt
+out.txt
