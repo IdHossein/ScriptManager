@@ -13,6 +13,10 @@ Script Manager gives you a visual tile-based dashboard to store and launch scrip
 
 </div>
 
+## Preview
+
+![Script Manager preview](assets/script-manager-preview.svg)
+
 ---
 
 ## Features
